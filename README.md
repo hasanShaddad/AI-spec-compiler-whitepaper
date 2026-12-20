@@ -4,6 +4,10 @@ Hassan Shaddad · 20 December 2026 · Status: proposal, not yet evaluated
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+**Keywords:** spec-driven development, AI coding agents, requirements engineering, BRD to agent specification, user stories, EARS notation, typed intermediate representation, design by contract, Merkle tree, incremental compilation, SMT solver, test generation, prompt compiler, token cost reduction.
+
+**How to cite:** Shaddad, H. (2026). *Business-to-agent specification compiler: white paper*. https://github.com/hasanShaddad/spec-compiler-whitepaper
+
 ## Executive summary
 
 This paper proposes a compiler that turns human-written business requirements into a compact, verified specification for AI agents. The human story stays the source. The agent specification, the development plan and the test cases are build outputs, regenerated on every change.

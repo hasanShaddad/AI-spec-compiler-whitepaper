@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use or refer to this white paper, please cite it as below."
+title: "Business-to-agent specification compiler: white paper"
+abstract: >-
+  A proposal for a compiler that turns human-written business requirements
+  into a compact, verified specification for AI agents. The human story stays
+  the source; the agent specification, development plan and test cases are
+  build outputs. The design combines a controlled source language (EARS), a
+  typed intermediate representation with contracts, static analysis inside
+  the build, and incremental compilation on a Merkle tree.
+authors:
+  - family-names: Shaddad
+    given-names: Hassan
+date-released: 2026-12-20
+url: "https://github.com/hasanShaddad/spec-compiler-whitepaper"
+repository-code: "https://github.com/hasanShaddad/spec-compiler-whitepaper"
+license: CC-BY-4.0
+keywords:
+  - spec-driven development
+  - AI coding agents
+  - requirements engineering
+  - EARS
+  - intermediate representation
+  - Merkle tree
+  - incremental compilation
+  - prompt compiler
+preferred-citation:
+  type: report
+  title: "Business-to-agent specification compiler: white paper"
+  authors:
+    - family-names: Shaddad
+      given-names: Hassan
+  year: 2026
+  month: 12
+  url: "https://github.com/hasanShaddad/spec-compiler-whitepaper"

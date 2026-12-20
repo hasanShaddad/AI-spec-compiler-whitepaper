@@ -1,0 +1,12 @@
+title: "Business-to-agent specification compiler: white paper"
+description: >-
+  A compiler that turns business requirements (BRD, user stories) into a
+  compact, verified specification for AI coding agents: EARS source language,
+  typed intermediate representation, static analysis, and Merkle-tree
+  incremental builds.
+author: Hassan Shaddad
+lang: en
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
